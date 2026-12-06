@@ -1,0 +1,51 @@
+{
+  "name": "mini-sk",
+  "version": "1.0.0",
+  "description": "Mini SK",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7758,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.meuapp.minisk0512o.pc",
+    "productName": "Mini SK",
+    "executableName": "mini-sk",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Mini SK",
+      "artifactName": "mini-sk-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "mini-sk-sem-instalar.exe"
+    }
+  }
+}
