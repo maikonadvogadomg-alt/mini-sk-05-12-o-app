@@ -1,0 +1,202 @@
+{
+  "titulo": "Mini-SK-05-12-O",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "ferramentas/banco-neon.html",
+      "nome": "Banco de Dados (Neon)",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💼"
+    },
+    {
+      "path": "ferramentas/cloud/analisador-v2.html",
+      "nome": "Analisador Local de Projetos — V2",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🩺"
+    },
+    {
+      "path": "ferramentas/cloud/analisador.html",
+      "nome": "Analisador de Projetos",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🩺"
+    },
+    {
+      "path": "ferramentas/cloud/caca-sql.html",
+      "nome": "🔍 Caça Esquema SQL",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💾"
+    },
+    {
+      "path": "ferramentas/cloud/cofre-config.html",
+      "nome": "⚖️ Cofre de Configurações",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "⚙️"
+    },
+    {
+      "path": "ferramentas/cloud/colecionador-codigo.html",
+      "nome": "Colecionador de Código",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💻"
+    },
+    {
+      "path": "ferramentas/cloud/comandos-termux.html",
+      "nome": "📦 Banco de Comandos Termux",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🎯"
+    },
+    {
+      "path": "ferramentas/cloud/conversor-imagem.html",
+      "nome": "Conversor de Imagem Econômico",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💬"
+    },
+    {
+      "path": "ferramentas/cloud/desmontador-backup.html",
+      "nome": "Restaurador Universal",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💾"
+    },
+    {
+      "path": "ferramentas/cloud/detector-api.html",
+      "nome": "Detector e Corretor de API",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🌟"
+    },
+    {
+      "path": "ferramentas/cloud/divisor-html.html",
+      "nome": "Divisor de HTML",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🎥"
+    },
+    {
+      "path": "ferramentas/cloud/juntador.html",
+      "nome": "Juntador de Projetos HTML",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📑"
+    },
+    {
+      "path": "ferramentas/cloud/leitor-universal.html",
+      "nome": "📂 Leitor Universal de Arquivos",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📄"
+    },
+    {
+      "path": "ferramentas/cloud/monica-guia.html",
+      "nome": "API Monica — Guia Visual",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🛠️"
+    },
+    {
+      "path": "ferramentas/cloud/monica-passo.html",
+      "nome": "Guia Monica API - Passo a Passo",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🎥"
+    },
+    {
+      "path": "ferramentas/cloud/montador-modulos.html",
+      "nome": "🧩 Montador de Módulos — PWA Jurídico",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🎓"
+    },
+    {
+      "path": "ferramentas/cloud/procurar-substituir.html",
+      "nome": "Procurar e Substituir",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🔍"
+    },
+    {
+      "path": "ferramentas/dissecador.html",
+      "nome": "🔬 Dissecador de Código",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💻"
+    },
+    {
+      "path": "ferramentas/dividir-juntar.html",
+      "nome": "✂️ Dividir e Juntar",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📋"
+    },
+    {
+      "path": "ferramentas/laboratorio-visual.html",
+      "nome": "🎯 Tocar e mudar",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "✍️"
+    },
+    {
+      "path": "ferramentas/mapeador.html",
+      "nome": "🗺 Mapeador de Projeto",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💬"
+    },
+    {
+      "path": "ferramentas/meu-projeto.html",
+      "nome": "🚀 Meu Projeto",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🔍"
+    },
+    {
+      "path": "ferramentas/passo-a-passo-neon.html",
+      "nome": "Passo a passo do Neon",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🔌"
+    },
+    {
+      "path": "index.html",
+      "nome": "Mini SK",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon.svg",
+      "emoji": "📂"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
